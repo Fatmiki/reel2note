@@ -149,6 +149,17 @@ mcp_servers:
     args: [mcp, --config, /etc/reel2note/config.yaml]
 ```
 
+## Use it from your chat agent (Telegram, Slack, Discord…)
+
+Share a public Reel, Short or TikTok link with your chat agent, in Telegram, Slack, Discord, WhatsApp, iMessage or whatever chat app your agent lives in, and the note lands in your Obsidian vault. Telegram is the example below:
+
+1. You send the link to your agent, for example "File this reel: <link>".
+2. The agent runs `reel2note add` for that link, using the [agent skill](#agent-skill-and-json-output) or the [MCP server](#mcp-over-stdio).
+3. reel2note downloads the audio without logins, transcribes it locally, and writes the Markdown note to the output folder in your config, such as a folder in your vault.
+4. The agent reads the note and replies in the chat with where it was filed and a short summary.
+
+This works with any agent that can run commands or MCP tools on the computer where reel2note is installed, such as Hermes, OpenClaw or Claude-based agents, whichever chat app it is connected to. Point the agent's reel2note config at your vault, and teach it, for example in its skill, to pass the link it receives to reel2note.
+
 ## FAQ
 
 **Does anything leave my computer?** Not with the default settings. Downloads come from the platform, transcription runs locally, and notes are written locally. Only the optional summary and AI clean-up send transcript text, and only to the endpoint you configure.
