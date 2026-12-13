@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reel2note"
+version = "0.1.0"
+description = "File transcripts from public video links as local Markdown notes"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Fatmiki"}]
+keywords = ["obsidian", "transcript", "whisper", "instagram", "reels", "youtube-shorts", "tiktok", "yt-dlp", "agent-skill", "mcp"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+  "Topic :: Text Processing :: Markup",
+]
+dependencies = ["yt-dlp", "faster-whisper", "numpy", "pyyaml"]
+
+[project.urls]
+Homepage = "https://github.com/Fatmiki/reel2note"
+Repository = "https://github.com/Fatmiki/reel2note"
+Issues = "https://github.com/Fatmiki/reel2note/issues"
+Changelog = "https://github.com/Fatmiki/reel2note/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+mlx = ["mlx-whisper"]
+instagram = ["instaloader>=4.16,<5"]
+mcp = ["mcp>=1.2,<2"]
+dev = ["pytest"]
+
+[project.scripts]
+reel2note = "reel2note.cli:main"

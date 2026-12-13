@@ -1,0 +1,33 @@
+output_dir: ~/Notes/Reels
+folder_template: "{platform}/{author}"
+filename_template: "{date} {id}.md"
+transcription:
+  backend: auto
+  model: small
+  language: auto
+  whisper_cli: whisper-cli
+  context_hint: true
+  base_hint: ""
+  style_hint: "Hello, and welcome back."
+corrections_path: corrections.yaml
+summary:
+  enabled: false
+  base_url: https://api.example.com/v1
+  model: example-model
+  api_key_env: OPENAI_API_KEY
+cleanup:
+  enabled: false
+  max_tokens: 1500
+  timeout_seconds: 60
+state_path: ~/.local/state/reel2note/seen.json
+rate_limit_seconds: 5
+video_timeout_seconds: 900
+keep_video: false
+account_timeout_seconds: 1800
+watch: []
+# Example entry (Instagram listing is EXPERIMENTAL)
+# watch:
+#   - platform: instagram
+#     handle: example_creator
+#     folder: examples
+#     tags: [example]

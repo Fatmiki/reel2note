@@ -1,0 +1,4 @@
+# Replace these sample URLs with public videos.
+https://www.instagram.com/reel/ExampleReel/
+https://www.youtube.com/shorts/Example1234
+https://www.tiktok.com/@example_creator/video/1234567890123456789
